@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.2.32616.157
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DIInWPF", "DIInWPF\DIInWPF.csproj", "{2710F3AD-5C7D-483C-950C-AD2D7D4D6F8D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WpfLibrary", "WpfLibrary\WpfLibrary.csproj", "{1A72CCBC-AA2B-443C-9A4C-87F371A7180C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2710F3AD-5C7D-483C-950C-AD2D7D4D6F8D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2710F3AD-5C7D-483C-950C-AD2D7D4D6F8D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2710F3AD-5C7D-483C-950C-AD2D7D4D6F8D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2710F3AD-5C7D-483C-950C-AD2D7D4D6F8D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1A72CCBC-AA2B-443C-9A4C-87F371A7180C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1A72CCBC-AA2B-443C-9A4C-87F371A7180C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1A72CCBC-AA2B-443C-9A4C-87F371A7180C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1A72CCBC-AA2B-443C-9A4C-87F371A7180C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BA775972-1E33-4CE3-ADA4-829795625F17}
+	EndGlobalSection
+EndGlobal
